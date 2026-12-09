@@ -73,7 +73,9 @@ test: add integration tests for modeline detection
     ```
 
 2. Add tests in `tests/`.
+
 3. Update the user-facing documentation.
+
 4. Run `make check`.
 
 ## Benchmarks
