@@ -41,6 +41,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
   and denied by the build-warnings default of the new setup-rust-toolchain
   action
 
+### Fixed
+
+- Update `tokio` to 1.54.1, resolving RUSTSEC-2026-0386. The scheduled supply
+  chain audit failed because tokio 1.53.2 `AsyncFd` constructors accept any
+  `T: AsRawFd`, violating I/O safety. Fixed in 1.53.3, where those
+  constructors are deprecated in favour of safe `register` variants
+- Update `serde_json` to 1.0.157, resolving RUSTSEC-2026-0649,
+  RUSTSEC-2026-0650, and RUSTSEC-2026-0659. Deserializing a `RawValue` from a
+  JSON map skipped validation, parsing a `Value` from untrusted input could
+  overflow the stack, and deserializing a `bool` in a map key could produce a
+  non-UTF-8 error message
+- Update the `dirs` crate to v7
+- Update `crossbeam-epoch` and the remaining patch and minor dependencies
+- Update `anyhow` to 1.0.103
+
 ## [0.0.2] - 2026-06-02
 
 ### Changed
