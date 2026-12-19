@@ -1,6 +1,6 @@
 [package]
 name = "gcode-language-server"
-version = "0.0.2"
+version = "0.0.3"
 edition = "2024"
 rust-version = "1.95.0"
 description = "A Language Server Protocol implementation for G-code files."

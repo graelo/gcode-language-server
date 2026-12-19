@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.0.3] - 2026-12-20
+
 ### Added
 
 - Add a Makefile as the canonical local verification workflow, including
@@ -32,7 +34,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
   crate-level documentation in `src/lib.rs`, and add complete crates.io/docs.rs
   package metadata
 - Align CI with github-actions-playbook v1.9: install Rust with
-  actions-rust-lang/setup-rust-toolchain pinned to the v2.0.0 tag instead of
+  actions-rust-lang/setup-rust-toolchain pinned to the v2.0.1 tag instead of
   the untagged dtolnay/rust-toolchain, rename targets to the singular target
   input, keep the action cache off, deny warnings in cargo builds, and drop
   the now-dead zizmor superfluous-actions config
@@ -43,7 +45,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ### Fixed
 
-- Update `tokio` to 1.54.1, resolving RUSTSEC-2026-0386. The scheduled supply
+- Update `tokio` to 1.54.2, resolving RUSTSEC-2026-0386. The scheduled supply
   chain audit failed because tokio 1.53.2 `AsyncFd` constructors accept any
   `T: AsRawFd`, violating I/O safety. Fixed in 1.53.3, where those
   constructors are deprecated in favour of safe `register` variants
@@ -54,7 +56,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
   non-UTF-8 error message
 - Update the `dirs` crate to v7
 - Update `crossbeam-epoch` and the remaining patch and minor dependencies
-- Update `anyhow` to 1.0.103
+- Update `anyhow` to 1.0.105
 
 ## [0.0.2] - 2026-06-02
 
@@ -96,6 +98,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 - Zero-copy tokenization
 - Unidirectional dependencies
 
-[Unreleased]: https://github.com/graelo/gcode-language-server/compare/v0.0.2...HEAD
+[Unreleased]: https://github.com/graelo/gcode-language-server/compare/v0.0.3...HEAD
+[0.0.3]: https://github.com/graelo/gcode-language-server/compare/v0.0.2...v0.0.3
 [0.0.2]: https://github.com/graelo/gcode-language-server/compare/v0.0.1...v0.0.2
 [0.0.1]: https://github.com/graelo/gcode-language-server/releases/tag/v0.0.1
